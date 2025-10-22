@@ -1,0 +1,20 @@
+# Ignore Visual Studio temporary files, build results, and user files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Ignore app settings secrets
+appsettings.Development.json
+
+# Ignore other common .NET build folders
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+*.log
